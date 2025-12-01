@@ -1,0 +1,12 @@
+{
+  "css.validate": false,
+  "tailwindCSS.includeLanguages": {
+    "blade": "html"
+  },
+  "files.associations": {
+    "*.blade.php": "html"
+  },
+  "emmet.includeLanguages": {
+    "blade": "html"
+  }
+}

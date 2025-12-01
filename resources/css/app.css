@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .quote-card {
+        @apply bg-white rounded-xl shadow-lg p-6 transition-all duration-300 hover:shadow-xl hover:scale-105;
+    }
+    
+    .category-badge {
+        @apply inline-block px-3 py-1 text-xs font-semibold rounded-full;
+    }
+}
